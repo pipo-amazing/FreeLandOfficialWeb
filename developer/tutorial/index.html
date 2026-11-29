@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f7f8f5">
+  <meta name="description" content="Watch FreeLand Browser developer tutorials and learn the Extension API.">
+  <title>Developer Tutorials — FreeLand Browser</title>
+  <script>try{if(localStorage.getItem('freeland-theme')==='dark')document.documentElement.dataset.theme='dark'}catch{}</script>
+  <link rel="icon" href="../../assets/images/freeland-logo.png" type="image/png"><link rel="stylesheet" href="../../css/styles.css"><link rel="stylesheet" href="css/tutorial.css">
+  <script src="js/tutorial.js" defer></script>
+  <script src="../../js/theme.js" defer></script>
+</head>
+<body>
+<header class="tutorial-header"><a class="brand" href="../../index.html" aria-label="FreeLand Browser home"><img class="brand-logo" src="../../assets/images/freeland-logo.png" alt=""><span>FreeLand <span class="brand-light">Developer</span></span></a><nav class="header-actions"><a class="header-link" href="../../index.html">← Back to FreeLand</a><button class="header-link theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" title="Switch to dark mode"><span aria-hidden="true">☾</span></button></nav></header>
+<main class="tutorial-main">
+  <section class="tutorial-layout" aria-label="Developer video tutorials">
+    <aside class="tutorial-info">
+      <p class="eyebrow"><span class="eyebrow-line"></span> Learn and build</p>
+      <h1 class="tutorial-title">Build with FreeLand.</h1>
+      <p class="tutorial-description">Follow the video lessons to get started with the FreeLand Extension API.</p>
+      <div class="learning-card"><span class="learning-icon" aria-hidden="true">✳</span><p class="eyebrow">YOUR LEARNING PATH</p><h2 id="lesson-report">Choose an episode</h2><p id="episode-report">Pick a season and episode in the player panel to begin.</p><div class="lesson-divider"></div><span class="lesson-position" id="lesson-position">No episode selected</span></div>
+      <a class="read-api-button" href="read.html"><span class="read-api-mark">MD</span><span><strong>Read Extension API</strong><small>Open EXTENSION_API.md</small></span><span class="read-api-arrow" aria-hidden="true">↗</span></a>
+      <p class="tutorial-note">Read the API guide alongside the video lessons.</p>
+    </aside>
+    <section class="player-panel" aria-label="Tutorial video player">
+      <div class="player-topline"><div><p class="eyebrow">Developer tutorials</p><h2 id="current-episode">Choose an episode</h2></div><span class="episode-count" id="episode-count">0 EP</span></div>
+      <div class="video-frame"><video class="tutorial-video" id="tutorial-video" controls playsinline preload="metadata" hidden aria-label="FreeLand developer tutorial"></video><div class="player-placeholder" id="player-placeholder"><span class="placeholder-play" aria-hidden="true">▶</span><p>Choose an episode to start watching</p></div></div>
+      <div class="video-tools"><div class="video-selectors"><label>Season<select id="season-select" disabled><option>Select a season</option></select></label><label>Episode<select id="episode-select" disabled><option>Select an episode</option></select></label></div><div class="player-controls"><button class="control-button" id="previous-button" type="button" aria-label="Previous episode" disabled>‹<span>Back</span></button><button class="control-button play-toggle" id="play-button" type="button" disabled><span class="play-symbol">▶</span><span>Play</span></button><button class="control-button" id="next-button" type="button" aria-label="Next episode" disabled><span>Next</span>›</button><label class="speed-control">Speed<select id="playback-speed" aria-label="Playback speed"><option value="1">1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select></label></div><p class="player-status" id="player-status" role="status" aria-live="polite">Loading tutorial list…</p></div>
+    </section>
+  </section>
+</main>
+<footer class="tutorial-footer"><span>© <span data-current-year>2026</span> FreeLand Browser</span><a href="../../index.html">FreeLand Browser home</a></footer>
+</body></html>
