@@ -69,3 +69,52 @@
   .extension-search { min-height: 48px; }
   .extension-search kbd { display: none; }
 }
+
+/* Complete the shared night theme for store-specific surfaces and controls. */
+html[data-theme="dark"] .extension-search {
+  border-color: var(--line);
+  background: rgba(27, 35, 29, .9);
+  color: var(--muted);
+  box-shadow: 0 9px 28px #00000020;
+}
+html[data-theme="dark"] .extension-search:focus-within {
+  border-color: #789b7d;
+  box-shadow: 0 0 0 3px #a9c5a61a;
+}
+html[data-theme="dark"] .extension-search input { color: var(--ink); }
+html[data-theme="dark"] .extension-search input::placeholder,
+html[data-theme="dark"] .extension-search kbd { color: #9eaa9f; }
+html[data-theme="dark"] .extension-search kbd { border-color: var(--line); }
+html[data-theme="dark"] .extension-library {
+  border-color: var(--line);
+  background: rgba(27, 35, 29, .88);
+  box-shadow: 0 18px 50px #00000024;
+}
+html[data-theme="dark"] .extension-card {
+  border-color: #38453b;
+  background: rgba(34, 43, 36, .96);
+}
+html[data-theme="dark"] .extension-card:hover {
+  border-color: #637a66;
+  box-shadow: 0 11px 26px #00000026;
+}
+html[data-theme="dark"] .category-chip:hover { background: #ffffff12; color: var(--forest); }
+html[data-theme="dark"] .category-chip.is-active {
+  border-color: #506752;
+  background: #344638;
+  color: #d4e5d3;
+}
+html[data-theme="dark"] .extension-icon { background: #344638; color: #c5ddc1; }
+html[data-theme="dark"] .icon-moon { background: #36394f; color: #d5d7ff; }
+html[data-theme="dark"] .icon-writing { background: #4b3d2c; color: #f1c58d; }
+html[data-theme="dark"] .icon-key { background: #4c3535; color: #f0b0ad; }
+html[data-theme="dark"] .extension-category { background: #303a32; color: #c0c9bf; }
+html[data-theme="dark"] .extension-author,
+html[data-theme="dark"] .store-note { color: #a3afa3; }
+html[data-theme="dark"] .empty-search-mark { background: #344638; color: var(--forest); }
+html[data-theme="dark"] .clear-search {
+  border-color: var(--line);
+  background: #263129;
+  color: var(--ink);
+}
+html[data-theme="dark"] .clear-search:hover { background: #344638; }
