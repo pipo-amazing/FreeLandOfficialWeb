@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8f5">
+  <meta name="description" content="Explore recommended extensions for a more personal web.">
+  <title>Extension Store — FreeLand Browser</title>
+  <script>try{if(localStorage.getItem('freeland-theme')==='dark')document.documentElement.dataset.theme='dark'}catch{}</script>
+  <link rel="icon" href="../assets/images/freeland-logo.png" type="image/png">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="css/store.css">
+  <script src="js/store.js" defer></script>
+  <script src="../js/theme.js" defer></script>
+</head>
+<body class="store-page">
+  <header class="site-header store-header">
+    <a class="brand" href="../index.html" aria-label="Go to FreeLand Browser home">
+      <img class="brand-logo" src="../assets/images/freeland-logo.png" alt="">
+      <span>FreeLand <span class="store-brand-light">Extension Store</span></span>
+    </a>
+    <nav class="header-actions" aria-label="Main navigation">
+      <a class="header-link store-home-link" href="../index.html">Home</a>
+      <a class="header-link" href="../community/index.html">Community</a>
+      <a class="header-link" href="../developer/tutorial/index.html">Developer</a>
+      <button class="header-link theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" title="Switch to dark mode"><span aria-hidden="true">☾</span></button>
+    </nav>
+  </header>
+
+  <main class="store-main">
+    <section class="store-intro" aria-labelledby="store-title">
+      <p class="eyebrow"><span class="eyebrow-line"></span> Make the web yours</p>
+      <h1 id="store-title">Find your next<br><span>favorite extension.</span></h1>
+      <p>Explore a few hand-picked tools for focus, privacy, and a more comfortable web.</p>
+
+      <form class="extension-search" role="search" id="extension-search-form">
+        <label class="visually-hidden" for="extension-search">Search extensions</label>
+        <span aria-hidden="true">⌕</span>
+        <input id="extension-search" type="search" placeholder="Search extensions…" autocomplete="off">
+        <kbd>⌘ K</kbd>
+      </form>
+    </section>
+
+    <section class="extension-library" aria-labelledby="recommendations-title">
+      <div class="library-heading">
+        <div>
+          <p class="eyebrow">A few good picks</p>
+          <h2 id="recommendations-title">Recommended extensions</h2>
+        </div>
+        <span class="result-count" id="result-count" aria-live="polite"></span>
+      </div>
+
+      <div class="category-filters" role="group" aria-label="Filter extensions by category">
+        <button class="category-chip is-active" type="button" data-category="all" aria-pressed="true">All</button>
+        <button class="category-chip" type="button" data-category="privacy" aria-pressed="false">Privacy</button>
+        <button class="category-chip" type="button" data-category="appearance" aria-pressed="false">Appearance</button>
+        <button class="category-chip" type="button" data-category="productivity" aria-pressed="false">Productivity</button>
+      </div>
+
+      <div class="extension-grid" id="extension-grid">
+        <article class="extension-card" data-category="privacy" data-search="ublock origin lite content blocker privacy lighter browsing">
+          <div class="extension-card-top">
+            <span class="extension-icon icon-shield" aria-hidden="true">◈</span>
+            <span class="extension-category">Privacy</span>
+          </div>
+          <h3>uBlock Origin Lite</h3>
+          <p class="extension-author">by Raymond Hill</p>
+          <p class="extension-description">A lightweight content blocker to help make everyday browsing quieter.</p>
+          <a class="extension-link" href="https://github.com/uBlockOrigin/uBOL-home" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="extension-card" data-category="appearance" data-search="dark reader dark mode appearance night theme websites">
+          <div class="extension-card-top">
+            <span class="extension-icon icon-moon" aria-hidden="true">☾</span>
+            <span class="extension-category">Appearance</span>
+          </div>
+          <h3>Dark Reader</h3>
+          <p class="extension-author">by Dark Reader Ltd</p>
+          <p class="extension-description">Add a dark theme to websites and adjust the look to your preference.</p>
+          <a class="extension-link" href="https://darkreader.org/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="extension-card" data-category="productivity" data-search="languagetool writing grammar spelling productivity">
+          <div class="extension-card-top">
+            <span class="extension-icon icon-writing" aria-hidden="true">Aa</span>
+            <span class="extension-category">Productivity</span>
+          </div>
+          <h3>LanguageTool</h3>
+          <p class="extension-author">by LanguageTooler GmbH</p>
+          <p class="extension-description">A writing assistant for spelling, grammar, and clearer messages.</p>
+          <a class="extension-link" href="https://languagetool.org/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="extension-card" data-category="privacy" data-search="bitwarden password manager security privacy passwords passkeys">
+          <div class="extension-card-top">
+            <span class="extension-icon icon-key" aria-hidden="true">⌑</span>
+            <span class="extension-category">Privacy</span>
+          </div>
+          <h3>Bitwarden</h3>
+          <p class="extension-author">by Bitwarden Inc.</p>
+          <p class="extension-description">Keep passwords and passkeys organized with an open-source password manager.</p>
+          <a class="extension-link" href="https://bitwarden.com/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+
+      <div class="extension-empty" id="extension-empty" hidden>
+        <span class="empty-search-mark" aria-hidden="true">⌕</span>
+        <h3>No extensions found</h3>
+        <p>Try a different name or choose another category.</p>
+        <button class="clear-search" type="button" id="clear-search">Clear search</button>
+      </div>
+
+      <p class="store-note">Recommendations link to each extension’s official website. Check FreeLand Browser compatibility before installing.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer store-footer">
+    <a href="../index.html">← Back to FreeLand Browser</a>
+    <span>© <span data-current-year>2026</span> FreeLand Browser</span>
+    <span>Made for the open web.</span>
+  </footer>
+</body>
+</html>
