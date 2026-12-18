@@ -126,3 +126,42 @@ html[data-theme="dark"] .download-button:not(.button-disabled):hover { border-co
   .footer-contact { order: 3; width: 100%; justify-content: center; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition-duration: .01ms !important; } }
+
+/* One shared navigation treatment across every page. */
+.main-site-header .header-actions { gap: 7px; }
+.main-site-header .header-link { white-space: nowrap; }
+.main-site-header .header-link[aria-current="page"] {
+  border-color: #cbd8ca;
+  background: rgba(85, 122, 95, .1);
+  color: var(--forest-deep);
+}
+html[data-theme="dark"] .main-site-header .header-link[aria-current="page"] {
+  border-color: #536653;
+  background: #ffffff12;
+  color: var(--ink);
+}
+@media (max-width: 760px) {
+  .main-site-header {
+    width: min(100% - 36px, 580px);
+    height: auto;
+    min-height: 70px;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 12px 0;
+  }
+  .main-site-header .header-actions {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    overflow-x: auto;
+    padding: 1px 1px 5px;
+    scrollbar-width: thin;
+  }
+  .main-site-header .header-link {
+    flex: 0 0 auto;
+    padding: 8px 9px;
+    font-size: 10px;
+  }
+  .main-site-header .theme-toggle { justify-self: auto; }
+}

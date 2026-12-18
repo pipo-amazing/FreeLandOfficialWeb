@@ -1,6 +1,6 @@
 /* Developer learning studio. The shared palette and blurred background come from ../../css/styles.css. */
-.tutorial-header, .tutorial-main, .tutorial-footer { width: min(1180px, calc(100% - 64px)); margin-inline: auto; }
-.tutorial-header { min-height: 78px; display: flex; align-items: center; justify-content: space-between; gap: 20px; border-bottom: 1px solid var(--line); }
+.tutorial-header, .tutorial-main, .tutorial-footer { width: min(1120px, calc(100% - 64px)); margin-inline: auto; }
+.tutorial-header { min-height: 84px; display: flex; align-items: center; justify-content: space-between; gap: 20px; border-bottom: 1px solid var(--line); }
 .tutorial-main { padding-top: 38px; padding-bottom: 52px; }
 .tutorial-layout { display: grid; grid-template-columns: minmax(230px,.72fr) minmax(0,1.42fr); align-items: start; gap: 30px; }
 .tutorial-info { padding: 14px 3px; }
@@ -55,7 +55,7 @@
 .tutorial-footer a { color: var(--forest); text-decoration: none; }
 .tutorial-footer a:hover { text-decoration: underline; }
 @media (max-width: 760px) {
- .tutorial-header, .tutorial-main, .tutorial-footer { width: min(100% - 36px, 620px); }
+ .tutorial-header, .tutorial-main, .tutorial-footer { width: min(100% - 36px, 580px); }
  .tutorial-header { min-height: 68px; }
  .tutorial-header .header-link { padding-inline: 9px; font-size: 10px; }
  .tutorial-main { padding-top: 27px; padding-bottom: 35px; }
@@ -69,7 +69,7 @@
  .player-placeholder { min-height: 210px; }
 }
 @media (max-width: 430px) {
- .tutorial-header, .tutorial-main, .tutorial-footer { width: calc(100% - 28px); }
+ .tutorial-header, .tutorial-main, .tutorial-footer { width: min(100% - 28px, 580px); }
  .player-topline { min-height: 58px; padding-inline: 12px; }
  .player-topline h2 { max-width: 235px; font-size: 11px; }
  .video-tools { padding: 10px; }

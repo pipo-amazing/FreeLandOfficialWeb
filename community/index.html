@@ -10,10 +10,20 @@
   <script src="../js/theme.js" defer></script>
 </head>
 <body class="chat-page">
-<header class="site-header community-header chat-header">
-  <a class="brand" href="../index.html" aria-label="FreeLand Browser home"><img class="brand-logo" src="../assets/images/freeland-logo.png" alt=""><span>FreeLand <span class="brand-light">Community</span></span></a>
-  <nav class="header-actions" aria-label="Main navigation"><a class="header-link" href="../extension/">ExtensionStore</a><a class="header-link" href="../developer/tutorial/">Developer</a><button class="header-link theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" title="Switch to dark mode"><span aria-hidden="true">☾</span></button><button class="header-link account-button" id="account-button" type="button">Sign in</button></nav>
-</header>
+<header class="site-header main-site-header community-header chat-header">
+    <a class="brand" href="../index.html" aria-label="FreeLand Browser home">
+      <img class="brand-logo" src="../assets/images/freeland-logo.png" alt="">
+      <span>FreeLand Browser</span>
+    </a>
+    <nav class="header-actions" aria-label="Main navigation">
+      <a class="header-link" href="../index.html">Home</a>
+      <a class="header-link" href="../extension/">ExtensionStore</a>
+      <a class="header-link" aria-current="page" href="index.html">Community</a>
+      <a class="header-link" href="../developer/tutorial/index.html">Developer</a>
+      <button class="header-link theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" title="Switch to dark mode"><span aria-hidden="true">☾</span></button>
+      <button class="header-link account-button" id="account-button" type="button">Sign in</button>
+    </nav>
+  </header>
 <main class="chat-shell" aria-label="FreeLand community chat">
   <aside class="room-sidebar" aria-label="Rooms">
     <div class="sidebar-title"><div><p class="eyebrow">FREELAND COMMUNITY</p><h1>Chat rooms</h1></div><button class="sidebar-add" id="create-room-button" type="button" aria-label="Create a room" title="Create a room">＋</button></div>

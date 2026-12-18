@@ -50,8 +50,8 @@
 
 @media (max-width: 700px) {
   .store-header, .store-main, .store-footer { width: min(100% - 36px, 580px); }
-  .store-header { min-height: 74px; }
-  .store-header .header-actions { gap: 5px; }
+  .store-header { min-height: 70px; }
+  .store-header .header-actions { width: 100%; display: flex; gap: 6px; overflow-x: auto; }
   .store-header .header-link { padding: 8px 9px; font-size: 10px; }
   .store-main { padding: 52px 0 60px; }
   .store-intro { margin-bottom: 36px; }
@@ -64,7 +64,7 @@
 }
 @media (max-width: 430px) {
   .store-header { align-items: flex-start; flex-wrap: wrap; padding: 10px 0; gap: 8px; }
-  .store-header .header-actions { width: 100%; display: grid; grid-template-columns: repeat(4, 1fr); }
+  .store-header .header-actions { width: 100%; display: flex; gap: 6px; overflow-x: auto; }
   .store-header .header-link { padding-inline: 5px; text-align: center; }
   .extension-search { min-height: 48px; }
   .extension-search kbd { display: none; }
