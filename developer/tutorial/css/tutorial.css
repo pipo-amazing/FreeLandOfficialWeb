@@ -56,7 +56,7 @@
 .tutorial-footer a:hover { text-decoration: underline; }
 @media (max-width: 760px) {
  .tutorial-header, .tutorial-main, .tutorial-footer { width: min(100% - 36px, 580px); }
- .tutorial-header { min-height: 68px; }
+ .tutorial-header { min-height: 70px; }
  .tutorial-header .header-link { padding-inline: 9px; font-size: 10px; }
  .tutorial-main { padding-top: 27px; padding-bottom: 35px; }
  .tutorial-layout { grid-template-columns: 1fr; gap: 18px; }

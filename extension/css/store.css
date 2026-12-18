@@ -63,7 +63,7 @@
   .store-footer { flex-wrap: wrap; justify-content: center; padding: 15px 0; }
 }
 @media (max-width: 430px) {
-  .store-header { align-items: flex-start; flex-wrap: wrap; padding: 10px 0; gap: 8px; }
+  .store-header { align-items: center; flex-wrap: wrap; padding: 12px 0; gap: 10px; }
   .store-header .header-actions { width: 100%; display: flex; gap: 6px; overflow-x: auto; }
   .store-header .header-link { padding-inline: 5px; text-align: center; }
   .extension-search { min-height: 48px; }

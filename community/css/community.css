@@ -70,9 +70,9 @@
   .community-footer { flex-wrap: wrap; justify-content: center; padding: 15px 0; }
 }
 @media (max-width: 430px) {
-  .community-header { align-items: flex-start; flex-wrap: wrap; padding: 10px 0; gap: 8px; }
+  .community-header { align-items: center; flex-wrap: wrap; padding: 12px 0; gap: 10px; }
   .community-header .header-actions { width: 100%; display: flex; overflow-x: auto; }
-  .community-header .header-link { padding-inline: 5px; text-align: center; }
+  .community-header .header-link { padding: 8px 9px; font-size: 10px; text-align: center; }
   .feed-toolbar { align-items: start; flex-direction: column; }
   .search-box { width: 100%; }
 }
